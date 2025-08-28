@@ -1,0 +1,13 @@
+/* estilos abreviados por espacio */ 
+body{font-family:sans-serif;background:#0b1020;color:#e6ecf3;margin:0;padding:0}
+.container{max-width:1000px;margin:0 auto;padding:20px}
+h2{margin:0 0 15px}
+.btn{padding:10px 14px;border-radius:8px;text-decoration:none}
+.btn.primary{background:#6aa5ff;color:white}
+.btn.danger{background:#ff6b6b;color:white}
+.card{background:#111833;padding:20px;border-radius:10px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;border-bottom:1px solid #333}
+th{background:#222}
+.alert.success{color:#3dcc8e}
+.alert.danger{color:#ff6b6b}
